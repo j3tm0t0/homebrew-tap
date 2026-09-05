@@ -5,23 +5,23 @@
 class GhKanban < Formula
   desc "Terminal UI for GitHub Projects v2"
   homepage "https://github.com/j3tm0t0/gh-kanban"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on "gh" => :recommended
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.1.0/gh-kanban_0.1.0_darwin_x86_64.tar.gz"
-      sha256 "9e6b7998e20b6697623ce5fafda837f2367d564252e84ac568f45329f392ba91"
+      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.2.0/gh-kanban_0.2.0_darwin_x86_64.tar.gz"
+      sha256 "fb57eb75713b7f9b6a00c0fa136186ff002ef1523d258343c01b31b0a6c7247e"
 
       define_method(:install) do
         bin.install "gh-kanban"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.1.0/gh-kanban_0.1.0_darwin_arm64.tar.gz"
-      sha256 "f31ef792fc973a84dee64b4084c24c3d7a3ee1ec9493222986713bfb24a9a83d"
+      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.2.0/gh-kanban_0.2.0_darwin_arm64.tar.gz"
+      sha256 "94c421eb2be877735ab49ffbece4e7d9a969c3ddbb696bdd32879fd747b00458"
 
       define_method(:install) do
         bin.install "gh-kanban"
@@ -31,15 +31,15 @@ class GhKanban < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.1.0/gh-kanban_0.1.0_linux_x86_64.tar.gz"
-      sha256 "d3fc1e788ba73f2ea611f068ef87f14055aaa31b6e9d6d06ac4dd30b868228a3"
+      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.2.0/gh-kanban_0.2.0_linux_x86_64.tar.gz"
+      sha256 "81ca9348961df3a714c77104f332a56abc3e3e40de1bcc194a08b19fc6e5f5df"
       define_method(:install) do
         bin.install "gh-kanban"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.1.0/gh-kanban_0.1.0_linux_arm64.tar.gz"
-      sha256 "2156e730cfaa66578fa81ce5d5c1d2c9e585efb3655dbef0def29c5c541d24c6"
+      url "https://github.com/j3tm0t0/gh-kanban/releases/download/v0.2.0/gh-kanban_0.2.0_linux_arm64.tar.gz"
+      sha256 "18cb9ee7d92d63c8f67cc6710ee064f0b911faf0394ffc18a571e11444affa46"
       define_method(:install) do
         bin.install "gh-kanban"
       end
