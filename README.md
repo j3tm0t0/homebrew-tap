@@ -6,6 +6,7 @@ Personal Homebrew tap.
 
 ```sh
 brew install j3tm0t0/tap/mac-fan
+brew install j3tm0t0/tap/pix68kcli
 brew install j3tm0t0/tap/sesstok
 ```
 
@@ -18,6 +19,8 @@ brew install j3tm0t0/tap/sesstok
 
 - [`mac-fan`](Formula/mac-fan.rb) — CLI fan controller for macOS
   ([source](https://github.com/j3tm0t0/mac-fan-cli))
+- [`pix68kcli`](Formula/pix68kcli.rb) — CLI for the HTTP API of pix68k, an X68000 emulator for Raspberry Pi
+  ([source](https://github.com/j3tm0t0/pix68k/tree/main/tools/pix68kcli))
 
 ### Third-party (mirrored here for convenience)
 
