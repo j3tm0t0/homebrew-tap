@@ -7,22 +7,22 @@ class Pix68kcli < Formula
   on_macos do
     on_arm do
       url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.0/pix68kcli-darwin-arm64"
-      sha256 "96778de61795a3e32a221fa9113b5a9eed327fe3a8164ac29fa5fc30f5cc2979"
+      sha256 "22ba2949d85ff19c0b98e5141239c2bab68065578c111a71732f7bc89ebf2940"
     end
     on_intel do
       url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.0/pix68kcli-darwin-amd64"
-      sha256 "0d681e096329e3c3d2771a2403cf43e375bbfd6e53d534b91b750f3bb303f642"
+      sha256 "256f673eaf0c6505b6a2c36ba2fe7c5e8578c3bc69eb0de02924dc3fae4af10d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.0/pix68kcli-linux-arm64"
-      sha256 "444461675dd2f3216d57458479fefe5955038f2f72f5e366701e56f729093bd6"
+      sha256 "6ae5f4a995364e77b1a2298fcc74c6e920f8261567d77a85a42ba87cdc52705e"
     end
     on_intel do
       url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.0/pix68kcli-linux-amd64"
-      sha256 "4422891dda7ffb377d0af2905f49af0b993c9aea406cb8febd661d89fd1ee7fb"
+      sha256 "e8466ce295a9cb08aa965ce3941f5a24a71459fde52bdccf75cbd5dbeb2e3c67"
     end
   end
 
