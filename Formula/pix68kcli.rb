@@ -1,28 +1,28 @@
 class Pix68kcli < Formula
   desc "CLI for the HTTP API of pix68k, an X68000 emulator for Raspberry Pi"
   homepage "https://github.com/j3tm0t0/pix68k"
-  version "0.2.8"
+  version "0.2.10"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.8/pix68kcli-darwin-arm64"
-      sha256 "fd71e98416af6fe63d3c37250f326174f06099d34448f47740e76edd5e390c60"
+      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.10/pix68kcli-darwin-arm64"
+      sha256 "d03c678aa47848609c9236060fe11bac8e7f9d7fa03ccd16b231cbcd792ceecb"
     end
     on_intel do
-      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.8/pix68kcli-darwin-amd64"
-      sha256 "956c1a50ab9d856ba308d0dc34f20450ef425c947c920a591319455aa5ee3088"
+      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.10/pix68kcli-darwin-amd64"
+      sha256 "924590b0be5a1df579ca9ea6f1c25f034c8a6eae83dc87893b57dd53172a07aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.8/pix68kcli-linux-arm64"
-      sha256 "ce520fe5e4ac90ee9cc10a11ab437eb7e3639d448dde01c3f94d5905d8551b82"
+      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.10/pix68kcli-linux-arm64"
+      sha256 "e43091cd41ec03d680b0c2b68cf4f678db8f4602a1d5db41059af0166060dab8"
     end
     on_intel do
-      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.8/pix68kcli-linux-amd64"
-      sha256 "db055aa9dce74f05d11beabe8c71633e5ffa2324cd742cccf8448b24a06b4b7e"
+      url "https://github.com/j3tm0t0/pix68k/releases/download/v0.2.10/pix68kcli-linux-amd64"
+      sha256 "591798b3000d45ef080a1c5f431a6ff47ea6d174a47150419c48e659b3d0edcd"
     end
   end
 
