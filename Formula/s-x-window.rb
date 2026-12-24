@@ -22,6 +22,11 @@ class SXWindow < Formula
     <<~EOS
       To choose S-X-Window on the login screen, run:
         sudo install -Dm644 #{opt_share}/xsessions/s-x-window.desktop /usr/share/xsessions/s-x-window.desktop
+      Do this only on a computer that you alone use: anyone who can change files in
+      Homebrew could then run code as whoever chooses this session. On a shared
+      computer, install the deb package instead.
+
+      After an upgrade, log out and log in again.
     EOS
   end
 
