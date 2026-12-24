@@ -1,6 +1,8 @@
 class SXWindow < Formula
   desc "Window manager that looks and works like SX-Window on the X68000"
   homepage "https://github.com/j3tm0t0/s-x-window"
+  url "https://github.com/j3tm0t0/s-x-window/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "63e46ef9b7aa7058a026f70d861651f6a3e3edc7a1383a6a7ad786062ce6e0ca"
   license "MIT"
   head "https://github.com/j3tm0t0/s-x-window.git", branch: "main"
 
